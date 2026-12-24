@@ -1,5 +1,16 @@
 # Merchant Ops Copilot
 
+<!-- about:start -->
+## About this project
+
+| | |
+|---|---|
+| **Purpose** | Agent that small Indian business owners can ask, in Hindi or English, about payments, refunds and settlements through the official Razorpay MCP server. Money actions need the owner's approval. |
+| **Why I created it** | Personal project to build a safe, evaluated agent on a real payments API, with approval-gated actions and a multilingual eval set. |
+| **Created** | 2026-10-30 |
+| **Last updated** | 2026-12-04 |
+<!-- about:end -->
+
 An agent a small Indian business owner can ask, in Hindi or English:
 
 - *"Why did yesterday's settlement come in low?"*
